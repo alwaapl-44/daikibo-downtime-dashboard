@@ -641,15 +641,8 @@
       "*": {
         "general": [
           {
-            "orientation": "vertical",
+            "orientation": "0",
             "responsive": true
-          }
-        ],
-        "data": [
-          {
-            "mode": "Basic",
-            "relativeRange": "",
-            "relativePeriod": ""
           }
         ],
         "header": [
@@ -744,7 +737,7 @@
             "fontColor": { "solid": { "color": "#2D2D2D" } }
           },
           {
-            "$id": "selected",
+            "$id": "selection:selected",
             "fontColor": { "solid": { "color": "#2D2D2D" } },
             "fontFamily": "Segoe UI Semibold"
           }
@@ -761,7 +754,7 @@
             "transparency": 70
           },
           {
-            "$id": "selected",
+            "$id": "selection:selected",
             "fillColor": { "solid": { "color": "#D8C2A2" } },
             "transparency": 30
           }
@@ -779,7 +772,7 @@
             "lineColor": { "solid": { "color": "#91A7C6" } }
           },
           {
-            "$id": "selected",
+            "$id": "selection:selected",
             "lineColor": { "solid": { "color": "#D8C2A2" } }
           }
         ]
@@ -1299,8 +1292,8 @@
         "lineStyles": [
           {
             "strokeWidth": 3,
-            "strokeLineJoin": "Round",
-            "lineStyle": "Solid",
+            "strokeLineJoin": "round",
+            "lineStyle": "solid",
             "showMarker": false,
             "markerShape": "circle",
             "markerSize": 4,
@@ -1340,8 +1333,8 @@
         "lineStyles": [
           {
             "strokeWidth": 2,
-            "strokeLineJoin": "Round",
-            "lineStyle": "Solid",
+            "strokeLineJoin": "round",
+            "lineStyle": "solid",
             "showMarker": false
           }
         ],
@@ -1368,8 +1361,8 @@
         "lineStyles": [
           {
             "strokeWidth": 2,
-            "strokeLineJoin": "Round",
-            "lineStyle": "Solid",
+            "strokeLineJoin": "round",
+            "lineStyle": "solid",
             "showMarker": false
           }
         ],
@@ -1391,7 +1384,7 @@
         "lineStyles": [
           {
             "strokeWidth": 3,
-            "strokeLineJoin": "Round",
+            "strokeLineJoin": "round",
             "showMarker": false
           }
         ],
@@ -1413,7 +1406,7 @@
         "lineStyles": [
           {
             "strokeWidth": 3,
-            "strokeLineJoin": "Round",
+            "strokeLineJoin": "round",
             "showMarker": false
           }
         ],
